@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kohat Traffic Police and Licensing Office, Kohat</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f6f8; margin: 0; }
+        .container { max-width: 600px; margin: 60px auto; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); padding: 40px; }
+        h1 { text-align: center; color: #2c3e50; }
+        .welcome { text-align: center; margin-bottom: 30px; font-size: 1.2em; color: #34495e; }
+        .auth-options { display: flex; justify-content: space-around; margin-top: 30px; }
+        .auth-block { background: #eaf1fb; border-radius: 8px; padding: 20px 30px; text-align: center; box-shadow: 0 1px 4px rgba(44,62,80,0.05); }
+        .auth-block h2 { margin: 0 0 10px 0; font-size: 1.1em; color: #2980b9; }
+        .auth-block a { display: block; margin: 8px 0; color: #2980b9; text-decoration: none; font-weight: bold; }
+        .auth-block a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Kohat Traffic Police and Licensing Office, Kohat</h1>
+        <div class="welcome">
+            Please sign in or sign up to continue.<br>
+            Select your role below:
+        </div>
+        <div class="auth-options">
+            <div class="auth-block">
+                <h2>Student</h2>
+                <a href="/signin/student/">Sign In</a>
+                <a href="/signup/student/">Sign Up</a>
+            </div>
+            <div class="auth-block">
+                <h2>Trainer</h2>
+                <a href="/signin/trainer/">Sign In</a>
+                <a href="/signup/trainer/">Sign Up</a>
+            </div>
+            <div class="auth-block">
+                <h2>Admin</h2>
+                <a href="/signin/admin/">Sign In</a>
+                <a href="/signup/admin/">Sign Up</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 
